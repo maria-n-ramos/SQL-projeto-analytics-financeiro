@@ -1,0 +1,10 @@
+# Dados locais
+data/
+
+# Ambientes e cache
+__pycache__/
+*.pyc
+.env
+
+# VS Code
+.vscode/
